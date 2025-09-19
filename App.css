@@ -1,0 +1,79 @@
+/* Container */
+.contact-form-container {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Headings */
+.contact-form-container h2,
+.contact-form-container h3 {
+  text-align: center;
+  color: #333;
+}
+
+/* Form */
+.contact-form-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Labels */
+.contact-form-container label {
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #555;
+}
+
+/* Inputs */
+.contact-form-container input[type="text"],
+.contact-form-container input[type="tel"] {
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1.5px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+}
+
+.contact-form-container input[type="text"]:focus,
+.contact-form-container input[type="tel"]:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* Button */
+.contact-form-container button {
+  padding: 12px;
+  background-color: #007bff;
+  color: white;
+  font-weight: 700;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+.contact-form-container button:hover {
+  background-color: #0056b3;
+}
+
+/* Stored contacts list */
+.contact-form-container ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.contact-form-container li {
+  background: #e9ecef;
+  margin-bottom: 8px;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 16px;
+  color: #333;
+}
